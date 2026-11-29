@@ -1,42 +1,122 @@
 [
   {
-    "name": "Ciel Omenbringer CSR [CSR (Foil)] (Distorted Reflections)",
-    "oldPrice": "$425.00",
-    "newPrice": "$350.00",
-    "change": "-17.6%",
+    "name": "Auspicious Manifestation CSR [CSR (Foil)] (Radiant Origins)",
+    "oldPrice": "$550.00",
+    "newPrice": "$700.00",
+    "change": "+27.3%",
+    "up": true,
+    "absDiff": 150.0
+  },
+  {
+    "name": "Grand Crusaders Ring [Foil] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$198.54",
+    "newPrice": "$164.27",
+    "change": "-17.3%",
     "up": false,
-    "absDiff": 75.0
+    "absDiff": 34.26999999999998
+  },
+  {
+    "name": "Fractal of Waves [Foil] (Radiant Origins)",
+    "oldPrice": "$59.50",
+    "newPrice": "$26.90",
+    "change": "-54.8%",
+    "up": false,
+    "absDiff": 32.6
+  },
+  {
+    "name": "Facet Together Curio Foil [Foil] (Phantom Monarchs)",
+    "oldPrice": "$29.99",
+    "newPrice": "$6.37",
+    "change": "-78.8%",
+    "up": false,
+    "absDiff": 23.619999999999997
+  },
+  {
+    "name": "Extricating Touch [Foil] (Abyssal Heaven)",
+    "oldPrice": "$24.98",
+    "newPrice": "$11.31",
+    "change": "-54.7%",
+    "up": false,
+    "absDiff": 13.67
+  },
+  {
+    "name": "Silver Soldier Curio Foil [Foil] (Radiant Origins)",
+    "oldPrice": "$23.24",
+    "newPrice": "$10.99",
+    "change": "-52.7%",
+    "up": false,
+    "absDiff": 12.249999999999998
+  },
+  {
+    "name": "Bleu Ace of Diamonds [Foil] (Radiant Origins)",
+    "oldPrice": "$20.99",
+    "newPrice": "$11.99",
+    "change": "-42.9%",
+    "up": false,
+    "absDiff": 8.999999999999998
+  },
+  {
+    "name": "Volcanic Crescendo [Foil] (Radiant Origins)",
+    "oldPrice": "$13.21",
+    "newPrice": "$7.92",
+    "change": "-40.0%",
+    "up": false,
+    "absDiff": 5.290000000000001
+  },
+  {
+    "name": "Aenean Guttering Flames [Foil] (.asphodel/paradise)",
+    "oldPrice": "$8.19",
+    "newPrice": "$11.97",
+    "change": "+46.2%",
+    "up": true,
+    "absDiff": 3.780000000000001
+  },
+  {
+    "name": "Slimecall Cyclone Curio Foil [Foil] (Radiant Origins)",
+    "oldPrice": "$20.09",
+    "newPrice": "$17.00",
+    "change": "-15.4%",
+    "up": false,
+    "absDiff": 3.09
+  },
+  {
+    "name": "Cometary Vantage [Foil] (Distorted Reflections)",
+    "oldPrice": "$10.75",
+    "newPrice": "$13.83",
+    "change": "+28.7%",
+    "up": true,
+    "absDiff": 3.08
+  },
+  {
+    "name": "Field of Ranks and Files [Foil] (Phantom Monarchs)",
+    "oldPrice": "$14.99",
+    "newPrice": "$11.99",
+    "change": "-20.0%",
+    "up": false,
+    "absDiff": 3.0
+  },
+  {
+    "name": "Lagomorph Piece [Foil] (Phantom Monarchs)",
+    "oldPrice": "$2.00",
+    "newPrice": "$4.71",
+    "change": "+135.5%",
+    "up": true,
+    "absDiff": 2.71
   },
   {
     "name": "Zinn Volnia Abbess [Foil] (Radiant Origins)",
-    "oldPrice": "$7.24",
-    "newPrice": "$4.62",
-    "change": "-36.2%",
+    "oldPrice": "$4.62",
+    "newPrice": "$2.16",
+    "change": "-53.2%",
     "up": false,
-    "absDiff": 2.62
+    "absDiff": 2.46
   },
   {
-    "name": "Classical Opening [Foil] (Radiant Origins)",
-    "oldPrice": "$4.32",
-    "newPrice": "$1.99",
-    "change": "-53.9%",
+    "name": "Diamond in the Rough [Foil] (Radiant Origins)",
+    "oldPrice": "$3.26",
+    "newPrice": "$0.95",
+    "change": "-70.9%",
     "up": false,
-    "absDiff": 2.33
-  },
-  {
-    "name": "Castling Boon [Foil] (Distorted Reflections)",
-    "oldPrice": "$5.99",
-    "newPrice": "$4.49",
-    "change": "-25.0%",
-    "up": false,
-    "absDiff": 1.5
-  },
-  {
-    "name": "Cyclonic Fatestone Windstalker Wolf [Foil] (Abyssal Heaven)",
-    "oldPrice": "$1.10",
-    "newPrice": "$2.21",
-    "change": "+100.9%",
-    "up": true,
-    "absDiff": 1.1099999999999999
+    "absDiff": 2.3099999999999996
   }
 ]

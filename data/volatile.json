@@ -1,50 +1,42 @@
 [
   {
-    "name": "Cardiac Vessel UR [Foil] (.asphodel/paradise)",
-    "oldPrice": "$130.99",
-    "newPrice": "$105.29",
-    "change": "-19.6%",
+    "name": "Topsy Decree [Foil] (Phantom Monarchs)",
+    "oldPrice": "$130.03",
+    "newPrice": "$95.05",
+    "change": "-26.9%",
     "up": false,
-    "absDiff": 25.700000000000003
+    "absDiff": 34.980000000000004
   },
   {
-    "name": "Lorraine Crux Knight [Foil] (Kickstarter Promotional Cards)",
-    "oldPrice": "$23.97",
-    "newPrice": "$29.95",
-    "change": "+24.9%",
+    "name": "Mercurial Heart [Normal] (Mercurial Heart Alter Edition)",
+    "oldPrice": "$12.20",
+    "newPrice": "$15.80",
+    "change": "+29.5%",
     "up": true,
-    "absDiff": 5.98
+    "absDiff": 3.6000000000000014
   },
   {
-    "name": "Spirit Blade Ensoul [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$18.99",
-    "newPrice": "$15.49",
-    "change": "-18.4%",
+    "name": "Guo Jia Blessed Scion [Foil] (Abyssal Heaven)",
+    "oldPrice": "$10.52",
+    "newPrice": "$8.71",
+    "change": "-17.2%",
     "up": false,
-    "absDiff": 3.4999999999999982
+    "absDiff": 1.8099999999999987
   },
   {
-    "name": "Quietus Blade [Foil] (Radiant Origins)",
-    "oldPrice": "$14.99",
-    "newPrice": "$11.94",
-    "change": "-20.3%",
-    "up": false,
-    "absDiff": 3.0500000000000007
-  },
-  {
-    "name": "Covert Manipulator [Normal] (Radiant Origins: Pantheon)",
-    "oldPrice": "$8.49",
-    "newPrice": "$11.00",
-    "change": "+29.6%",
+    "name": "Freezing Gambit [Foil] (Phantom Monarchs)",
+    "oldPrice": "$2.00",
+    "newPrice": "$3.51",
+    "change": "+75.5%",
     "up": true,
-    "absDiff": 2.51
+    "absDiff": 1.5099999999999998
   },
   {
-    "name": "Savage Sunder [Foil] (Abyssal Heaven)",
-    "oldPrice": "$2.99",
-    "newPrice": "$0.99",
-    "change": "-66.9%",
+    "name": "Spirit of Fortuitous Water [Foil] (Abyssal Heaven)",
+    "oldPrice": "$6.33",
+    "newPrice": "$4.99",
+    "change": "-21.2%",
     "up": false,
-    "absDiff": 2.0
+    "absDiff": 1.3399999999999999
   }
 ]

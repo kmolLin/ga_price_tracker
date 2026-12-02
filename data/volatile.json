@@ -1,42 +1,90 @@
 [
   {
-    "name": "Topsy Decree [Foil] (Phantom Monarchs)",
-    "oldPrice": "$130.03",
-    "newPrice": "$95.05",
-    "change": "-26.9%",
+    "name": "Nox Final Release CSR [CSR (Foil)] (Radiant Origins)",
+    "oldPrice": "$305.00",
+    "newPrice": "$249.99",
+    "change": "-18.0%",
     "up": false,
-    "absDiff": 34.980000000000004
+    "absDiff": 55.00999999999999
   },
   {
-    "name": "Mercurial Heart [Normal] (Mercurial Heart Alter Edition)",
-    "oldPrice": "$12.20",
-    "newPrice": "$15.80",
-    "change": "+29.5%",
+    "name": "Veiling Breeze [Normal] (Dawn of Ashes 1st Edition)",
+    "oldPrice": "$39.99",
+    "newPrice": "$0.38",
+    "change": "-99.0%",
+    "up": false,
+    "absDiff": 39.61
+  },
+  {
+    "name": "Cordelia Aurous Kaiser CSR [CSR (Foil)] (Mercurial Heart)",
+    "oldPrice": "$197.61",
+    "newPrice": "$233.87",
+    "change": "+18.3%",
     "up": true,
-    "absDiff": 3.6000000000000014
+    "absDiff": 36.25999999999999
   },
   {
-    "name": "Guo Jia Blessed Scion [Foil] (Abyssal Heaven)",
-    "oldPrice": "$10.52",
-    "newPrice": "$8.71",
-    "change": "-17.2%",
-    "up": false,
-    "absDiff": 1.8099999999999987
-  },
-  {
-    "name": "Freezing Gambit [Foil] (Phantom Monarchs)",
-    "oldPrice": "$2.00",
-    "newPrice": "$3.51",
-    "change": "+75.5%",
+    "name": "mindbreak bullet [Foil] (Alchemical Revolution)",
+    "oldPrice": "$0.50",
+    "newPrice": "$7.99",
+    "change": "+1498.0%",
     "up": true,
-    "absDiff": 1.5099999999999998
+    "absDiff": 7.49
   },
   {
-    "name": "Spirit of Fortuitous Water [Foil] (Abyssal Heaven)",
-    "oldPrice": "$6.33",
-    "newPrice": "$4.99",
-    "change": "-21.2%",
+    "name": "Beastbond Paws [Foil] (Fractured Crown)",
+    "oldPrice": "$6.57",
+    "newPrice": "$4.40",
+    "change": "-33.0%",
     "up": false,
-    "absDiff": 1.3399999999999999
+    "absDiff": 2.17
+  },
+  {
+    "name": "Crossroads Specter [Foil] (Distorted Reflections)",
+    "oldPrice": "$2.99",
+    "newPrice": "$0.99",
+    "change": "-66.9%",
+    "up": false,
+    "absDiff": 2.0
+  },
+  {
+    "name": "violet haze [Foil] (Alchemical Revolution)",
+    "oldPrice": "$3.00",
+    "newPrice": "$5.00",
+    "change": "+66.7%",
+    "up": true,
+    "absDiff": 2.0
+  },
+  {
+    "name": "Razorvine [Normal] (Supporter Pack 2)",
+    "oldPrice": "$4.09",
+    "newPrice": "$2.54",
+    "change": "-37.9%",
+    "up": false,
+    "absDiff": 1.5499999999999998
+  },
+  {
+    "name": "Floodborne Swing [Foil] (Radiant Origins)",
+    "oldPrice": "$2.99",
+    "newPrice": "$1.59",
+    "change": "-46.8%",
+    "up": false,
+    "absDiff": 1.4000000000000001
+  },
+  {
+    "name": "Chime of Endless Dreams [Foil] (Radiant Origins)",
+    "oldPrice": "$8.77",
+    "newPrice": "$7.37",
+    "change": "-16.0%",
+    "up": false,
+    "absDiff": 1.3999999999999995
+  },
+  {
+    "name": "Galahad Court Knight [Foil] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$1.99",
+    "newPrice": "$0.99",
+    "change": "-50.3%",
+    "up": false,
+    "absDiff": 1.0
   }
 ]

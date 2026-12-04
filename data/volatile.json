@@ -1,89 +1,25 @@
 [
   {
-    "name": "Nox Final Release CSR [CSR (Foil)] (Radiant Origins)",
-    "oldPrice": "$305.00",
-    "newPrice": "$249.99",
-    "change": "-18.0%",
+    "name": "Imperious Highlander [Normal] (Promotional Cards)",
+    "oldPrice": "$4.27",
+    "newPrice": "$0.49",
+    "change": "-88.5%",
     "up": false,
-    "absDiff": 55.00999999999999
+    "absDiff": 3.7799999999999994
   },
   {
-    "name": "Veiling Breeze [Normal] (Dawn of Ashes 1st Edition)",
-    "oldPrice": "$39.99",
-    "newPrice": "$0.38",
-    "change": "-99.0%",
-    "up": false,
-    "absDiff": 39.61
-  },
-  {
-    "name": "Cordelia Aurous Kaiser CSR [CSR (Foil)] (Mercurial Heart)",
-    "oldPrice": "$197.61",
-    "newPrice": "$233.87",
-    "change": "+18.3%",
-    "up": true,
-    "absDiff": 36.25999999999999
-  },
-  {
-    "name": "mindbreak bullet [Foil] (Alchemical Revolution)",
-    "oldPrice": "$0.50",
-    "newPrice": "$7.99",
-    "change": "+1498.0%",
-    "up": true,
-    "absDiff": 7.49
-  },
-  {
-    "name": "Beastbond Paws [Foil] (Fractured Crown)",
-    "oldPrice": "$6.57",
-    "newPrice": "$4.40",
-    "change": "-33.0%",
-    "up": false,
-    "absDiff": 2.17
-  },
-  {
-    "name": "Crossroads Specter [Foil] (Distorted Reflections)",
-    "oldPrice": "$2.99",
+    "name": "Erupting Rhapsody [Foil] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$2.33",
     "newPrice": "$0.99",
-    "change": "-66.9%",
+    "change": "-57.5%",
     "up": false,
-    "absDiff": 2.0
+    "absDiff": 1.34
   },
   {
-    "name": "violet haze [Foil] (Alchemical Revolution)",
-    "oldPrice": "$3.00",
-    "newPrice": "$5.00",
-    "change": "+66.7%",
-    "up": true,
-    "absDiff": 2.0
-  },
-  {
-    "name": "Razorvine [Normal] (Supporter Pack 2)",
-    "oldPrice": "$4.09",
-    "newPrice": "$2.54",
-    "change": "-37.9%",
-    "up": false,
-    "absDiff": 1.5499999999999998
-  },
-  {
-    "name": "Floodborne Swing [Foil] (Radiant Origins)",
-    "oldPrice": "$2.99",
-    "newPrice": "$1.59",
-    "change": "-46.8%",
-    "up": false,
-    "absDiff": 1.4000000000000001
-  },
-  {
-    "name": "Chime of Endless Dreams [Foil] (Radiant Origins)",
-    "oldPrice": "$8.77",
-    "newPrice": "$7.37",
-    "change": "-16.0%",
-    "up": false,
-    "absDiff": 1.3999999999999995
-  },
-  {
-    "name": "Galahad Court Knight [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$1.99",
-    "newPrice": "$0.99",
-    "change": "-50.3%",
+    "name": "arisanna lucent arbiter [Foil] (Alchemical Revolution)",
+    "oldPrice": "$5.99",
+    "newPrice": "$4.99",
+    "change": "-16.7%",
     "up": false,
     "absDiff": 1.0
   }

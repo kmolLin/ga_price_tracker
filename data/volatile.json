@@ -1,26 +1,18 @@
 [
   {
-    "name": "Imperious Highlander [Normal] (Promotional Cards)",
-    "oldPrice": "$4.27",
-    "newPrice": "$0.49",
-    "change": "-88.5%",
+    "name": "Brooch X Ultra [Foil] (.asphodel/paradise)",
+    "oldPrice": "$7.82",
+    "newPrice": "$5.74",
+    "change": "-26.6%",
     "up": false,
-    "absDiff": 3.7799999999999994
+    "absDiff": 2.08
   },
   {
-    "name": "Erupting Rhapsody [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$2.33",
-    "newPrice": "$0.99",
-    "change": "-57.5%",
+    "name": "Mordred Flawless Blade [Foil] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$4.22",
+    "newPrice": "$2.96",
+    "change": "-29.9%",
     "up": false,
-    "absDiff": 1.34
-  },
-  {
-    "name": "arisanna lucent arbiter [Foil] (Alchemical Revolution)",
-    "oldPrice": "$5.99",
-    "newPrice": "$4.99",
-    "change": "-16.7%",
-    "up": false,
-    "absDiff": 1.0
+    "absDiff": 1.2599999999999998
   }
 ]

@@ -1,18 +1,18 @@
 [
   {
-    "name": "Brooch X Ultra [Foil] (.asphodel/paradise)",
-    "oldPrice": "$7.82",
-    "newPrice": "$5.74",
-    "change": "-26.6%",
+    "name": "Dungeon Guide [Normal] (Promotional Cards)",
+    "oldPrice": "$344.50",
+    "newPrice": "$150.00",
+    "change": "-56.5%",
     "up": false,
-    "absDiff": 2.08
+    "absDiff": 194.5
   },
   {
-    "name": "Mordred Flawless Blade [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$4.22",
-    "newPrice": "$2.96",
-    "change": "-29.9%",
+    "name": "Haniel Archangel of Spectra [Foil] (Radiant Origins)",
+    "oldPrice": "$119.99",
+    "newPrice": "$99.99",
+    "change": "-16.7%",
     "up": false,
-    "absDiff": 1.2599999999999998
+    "absDiff": 20.0
   }
 ]

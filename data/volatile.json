@@ -1,18 +1,50 @@
 [
   {
-    "name": "Dungeon Guide [Normal] (Promotional Cards)",
-    "oldPrice": "$344.50",
-    "newPrice": "$150.00",
-    "change": "-56.5%",
+    "name": "Focusing Gem [Foil] (Radiant Origins)",
+    "oldPrice": "$19.99",
+    "newPrice": "$5.99",
+    "change": "-70.0%",
     "up": false,
-    "absDiff": 194.5
+    "absDiff": 13.999999999999998
   },
   {
-    "name": "Haniel Archangel of Spectra [Foil] (Radiant Origins)",
-    "oldPrice": "$119.99",
-    "newPrice": "$99.99",
-    "change": "-16.7%",
+    "name": "Incendiary Shot [Foil] (Supporter Pack 2)",
+    "oldPrice": "$10.99",
+    "newPrice": "$14.99",
+    "change": "+36.4%",
+    "up": true,
+    "absDiff": 4.0
+  },
+  {
+    "name": "Greater Boon of Detachment [Normal] (Radiant Origins: Pantheon)",
+    "oldPrice": "$16.66",
+    "newPrice": "$13.99",
+    "change": "-16.0%",
     "up": false,
-    "absDiff": 20.0
+    "absDiff": 2.67
+  },
+  {
+    "name": "Juggle Knives [Foil] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$2.49",
+    "newPrice": "$0.99",
+    "change": "-60.2%",
+    "up": false,
+    "absDiff": 1.5000000000000002
+  },
+  {
+    "name": "Restorative Flame [Foil] (Abyssal Heaven)",
+    "oldPrice": "$6.70",
+    "newPrice": "$7.93",
+    "change": "+18.4%",
+    "up": true,
+    "absDiff": 1.2299999999999995
+  },
+  {
+    "name": "Carpsong Coda [Normal] (Abyssal Heaven)",
+    "oldPrice": "$2.21",
+    "newPrice": "$0.99",
+    "change": "-55.2%",
+    "up": false,
+    "absDiff": 1.22
   }
 ]

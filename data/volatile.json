@@ -1,50 +1,82 @@
 [
   {
-    "name": "Focusing Gem [Foil] (Radiant Origins)",
-    "oldPrice": "$19.99",
-    "newPrice": "$5.99",
-    "change": "-70.0%",
+    "name": "Rowland Schwartz Knight CSR [CSR (Foil)] (Phantom Monarchs)",
+    "oldPrice": "$100.00",
+    "newPrice": "$129.63",
+    "change": "+29.6%",
+    "up": true,
+    "absDiff": 29.629999999999995
+  },
+  {
+    "name": "Reclaim [Foil] (Supporter Pack 1)",
+    "oldPrice": "$34.99",
+    "newPrice": "$17.99",
+    "change": "-48.6%",
     "up": false,
-    "absDiff": 13.999999999999998
+    "absDiff": 17.000000000000004
   },
   {
     "name": "Incendiary Shot [Foil] (Supporter Pack 2)",
-    "oldPrice": "$10.99",
-    "newPrice": "$14.99",
-    "change": "+36.4%",
+    "oldPrice": "$14.99",
+    "newPrice": "$11.66",
+    "change": "-22.2%",
+    "up": false,
+    "absDiff": 3.33
+  },
+  {
+    "name": "Rococo Explosive Maven [Normal] (.asphodel/paradise Event Pack)",
+    "oldPrice": "$9.95",
+    "newPrice": "$12.97",
+    "change": "+30.4%",
     "up": true,
-    "absDiff": 4.0
+    "absDiff": 3.0200000000000014
   },
   {
-    "name": "Greater Boon of Detachment [Normal] (Radiant Origins: Pantheon)",
-    "oldPrice": "$16.66",
-    "newPrice": "$13.99",
-    "change": "-16.0%",
-    "up": false,
-    "absDiff": 2.67
-  },
-  {
-    "name": "Juggle Knives [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$2.49",
-    "newPrice": "$0.99",
-    "change": "-60.2%",
-    "up": false,
-    "absDiff": 1.5000000000000002
-  },
-  {
-    "name": "Restorative Flame [Foil] (Abyssal Heaven)",
-    "oldPrice": "$6.70",
-    "newPrice": "$7.93",
-    "change": "+18.4%",
+    "name": "Dawn of Ashes Alter Edition Booster Pack [Normal] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$7.00",
+    "newPrice": "$9.99",
+    "change": "+42.7%",
     "up": true,
-    "absDiff": 1.2299999999999995
+    "absDiff": 2.99
   },
   {
-    "name": "Carpsong Coda [Normal] (Abyssal Heaven)",
-    "oldPrice": "$2.21",
-    "newPrice": "$0.99",
-    "change": "-55.2%",
+    "name": "Volcanic Crescendo [Foil] (Radiant Origins)",
+    "oldPrice": "$7.92",
+    "newPrice": "$5.79",
+    "change": "-26.9%",
     "up": false,
-    "absDiff": 1.22
+    "absDiff": 2.13
+  },
+  {
+    "name": "Soothing Potion [Foil] (Radiant Origins)",
+    "oldPrice": "$7.66",
+    "newPrice": "$6.49",
+    "change": "-15.3%",
+    "up": false,
+    "absDiff": 1.17
+  },
+  {
+    "name": "conjure downpour [Foil] (Alchemical Revolution)",
+    "oldPrice": "$3.83",
+    "newPrice": "$5.00",
+    "change": "+30.5%",
+    "up": true,
+    "absDiff": 1.17
+  },
+  {
+    "name": "Nimble Longbowman [Foil] (Radiant Origins)",
+    "oldPrice": "$5.99",
+    "newPrice": "$4.99",
+    "change": "-16.7%",
+    "up": false,
+    "absDiff": 1.0
+  },
+  {
+    "name": "Diana Cursebreaker [Foil] (Alchemical Revolution)",
+    "oldPrice": "$3.99",
+    "newPrice": "$2.99",
+    "change": "-25.1%",
+    "up": false,
+    "absDiff": 1.0
   }
 ]

@@ -1,74 +1,18 @@
 [
   {
-    "name": "Guo Jia Heavens Favored [Foil] (Abyssal Heaven)",
-    "oldPrice": "$29.50",
-    "newPrice": "$24.99",
-    "change": "-15.3%",
+    "name": "Harness Lightning [Foil] (Radiant Origins Event Pack)",
+    "oldPrice": "$54.99",
+    "newPrice": "$42.49",
+    "change": "-22.7%",
     "up": false,
-    "absDiff": 4.510000000000002
+    "absDiff": 12.5
   },
   {
-    "name": "Poisoned Dagger [Foil] (Fractured Crown)",
-    "oldPrice": "$14.99",
-    "newPrice": "$10.99",
-    "change": "-26.7%",
-    "up": false,
-    "absDiff": 4.0
-  },
-  {
-    "name": "Tweedledee Contrarian Poet [Foil] (Phantom Monarchs)",
-    "oldPrice": "$17.26",
-    "newPrice": "$20.84",
-    "change": "+20.7%",
+    "name": "Kongming Fel Eidolon [Normal] (Radiant Origins: Pantheon)",
+    "oldPrice": "$2.00",
+    "newPrice": "$5.99",
+    "change": "+199.5%",
     "up": true,
-    "absDiff": 3.5799999999999983
-  },
-  {
-    "name": "Alchemical Revolution Alter Edition Booster Pack [Normal] (Alchemical Revolution Alter Edition)",
-    "oldPrice": "$7.99",
-    "newPrice": "$5.50",
-    "change": "-31.2%",
-    "up": false,
-    "absDiff": 2.49
-  },
-  {
-    "name": "Ornamental Greatsword [Foil] (Fractured Crown)",
-    "oldPrice": "$15.29",
-    "newPrice": "$12.99",
-    "change": "-15.0%",
-    "up": false,
-    "absDiff": 2.299999999999999
-  },
-  {
-    "name": "Beastbond Ears [Foil] (Fractured Crown)",
-    "oldPrice": "$3.87",
-    "newPrice": "$1.99",
-    "change": "-48.6%",
-    "up": false,
-    "absDiff": 1.8800000000000001
-  },
-  {
-    "name": "Natures Appeal [Foil] (Mortal Ambition)",
-    "oldPrice": "$5.35",
-    "newPrice": "$3.75",
-    "change": "-29.9%",
-    "up": false,
-    "absDiff": 1.5999999999999996
-  },
-  {
-    "name": "Bauble of Abundance [Foil] (Fractured Crown)",
-    "oldPrice": "$3.39",
-    "newPrice": "$2.24",
-    "change": "-33.9%",
-    "up": false,
-    "absDiff": 1.15
-  },
-  {
-    "name": "Sharpening Stone [Foil] (Fractured Crown)",
-    "oldPrice": "$2.99",
-    "newPrice": "$1.99",
-    "change": "-33.4%",
-    "up": false,
-    "absDiff": 1.0000000000000002
+    "absDiff": 3.99
   }
 ]

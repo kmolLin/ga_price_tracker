@@ -1,18 +1,82 @@
 [
   {
-    "name": "Harness Lightning [Foil] (Radiant Origins Event Pack)",
-    "oldPrice": "$54.99",
-    "newPrice": "$42.49",
-    "change": "-22.7%",
+    "name": "Benediction Angel Curio Foil [Foil] (Radiant Origins)",
+    "oldPrice": "$113.33",
+    "newPrice": "$89.99",
+    "change": "-20.6%",
     "up": false,
-    "absDiff": 12.5
+    "absDiff": 23.340000000000003
   },
   {
-    "name": "Kongming Fel Eidolon [Normal] (Radiant Origins: Pantheon)",
-    "oldPrice": "$2.00",
-    "newPrice": "$5.99",
-    "change": "+199.5%",
+    "name": "asphodel cantabile 1st Edition Booster Box [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$113.48",
+    "newPrice": "$93.68",
+    "change": "-17.4%",
+    "up": false,
+    "absDiff": 19.799999999999997
+  },
+  {
+    "name": "Topsy Decree [Foil] (Phantom Monarchs)",
+    "oldPrice": "$95.05",
+    "newPrice": "$109.99",
+    "change": "+15.7%",
     "up": true,
-    "absDiff": 3.99
+    "absDiff": 14.939999999999998
+  },
+  {
+    "name": "Slash and Burn [Foil] (Alchemical Revolution Alter Edition)",
+    "oldPrice": "$40.63",
+    "newPrice": "$47.49",
+    "change": "+16.9%",
+    "up": true,
+    "absDiff": 6.859999999999999
+  },
+  {
+    "name": "Radiant Origin of Ranger [Foil] (Radiant Origins)",
+    "oldPrice": "$6.99",
+    "newPrice": "$2.99",
+    "change": "-57.2%",
+    "up": false,
+    "absDiff": 4.0
+  },
+  {
+    "name": "Beseech the Winds [Foil] (Phantom Monarchs Event Pack)",
+    "oldPrice": "$13.74",
+    "newPrice": "$10.70",
+    "change": "-22.1%",
+    "up": false,
+    "absDiff": 3.040000000000001
+  },
+  {
+    "name": "Stifling Aethercharge [Foil] (Radiant Origins)",
+    "oldPrice": "$4.08",
+    "newPrice": "$1.33",
+    "change": "-67.4%",
+    "up": false,
+    "absDiff": 2.75
+  },
+  {
+    "name": "crystalline mirror [Foil] (Alchemical Revolution)",
+    "oldPrice": "$12.99",
+    "newPrice": "$14.99",
+    "change": "+15.4%",
+    "up": true,
+    "absDiff": 2.0
+  },
+  {
+    "name": "Shade Striker [Foil] (Radiant Origins)",
+    "oldPrice": "$1.99",
+    "newPrice": "$0.62",
+    "change": "-68.8%",
+    "up": false,
+    "absDiff": 1.37
+  },
+  {
+    "name": "Radiant Origin of Mage [Foil] (Radiant Origins)",
+    "oldPrice": "$5.66",
+    "newPrice": "$4.39",
+    "change": "-22.4%",
+    "up": false,
+    "absDiff": 1.2700000000000005
   }
 ]

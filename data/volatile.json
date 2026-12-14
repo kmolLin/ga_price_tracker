@@ -1,58 +1,122 @@
 [
   {
-    "name": "Angelic Channeling 044A [Foil] (Radiant Origins)",
-    "oldPrice": "$500.00",
-    "newPrice": "$199.95",
-    "change": "-60.0%",
-    "up": false,
-    "absDiff": 300.05
-  },
-  {
-    "name": "asphodel cantabile 1st Edition Booster Box [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$93.68",
-    "newPrice": "$75.50",
-    "change": "-19.4%",
-    "up": false,
-    "absDiff": 18.180000000000007
-  },
-  {
-    "name": "Statius Absolving Keeper [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$40.00",
-    "newPrice": "$32.71",
+    "name": "Nuriel Seraphic Paladin CSR [CSR (Foil)] (Radiant Origins)",
+    "oldPrice": "$366.64",
+    "newPrice": "$299.99",
     "change": "-18.2%",
     "up": false,
-    "absDiff": 7.289999999999999
+    "absDiff": 66.64999999999998
   },
   {
-    "name": "Wind Resonance Bauble [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$6.93",
-    "newPrice": "$1.34",
-    "change": "-80.7%",
+    "name": "Nullifying Lantern Curio Foil [Foil] (Phantom Monarchs)",
+    "oldPrice": "$103.22",
+    "newPrice": "$69.99",
+    "change": "-32.2%",
     "up": false,
-    "absDiff": 5.59
+    "absDiff": 33.230000000000004
   },
   {
-    "name": "Water Resonance Bauble [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$6.30",
-    "newPrice": "$1.75",
-    "change": "-72.2%",
-    "up": false,
-    "absDiff": 4.55
+    "name": "Augustine Votary of Yore [Foil] (.asphodel/paradise)",
+    "oldPrice": "$17.95",
+    "newPrice": "$26.09",
+    "change": "+45.3%",
+    "up": true,
+    "absDiff": 8.14
   },
   {
-    "name": "Fire Resonance Bauble [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$5.44",
-    "newPrice": "$1.91",
-    "change": "-64.9%",
+    "name": "Kizuna AI Virtual Artist [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$22.98",
+    "newPrice": "$15.56",
+    "change": "-32.3%",
     "up": false,
-    "absDiff": 3.5300000000000002
+    "absDiff": 7.42
   },
   {
-    "name": "Evil Claw Malacoda [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$6.98",
-    "newPrice": "$4.98",
-    "change": "-28.7%",
+    "name": "Sink into Oblivion [Normal] (Promotional Cards)",
+    "oldPrice": "$9.93",
+    "newPrice": "$3.00",
+    "change": "-69.8%",
     "up": false,
-    "absDiff": 2.0
+    "absDiff": 6.93
+  },
+  {
+    "name": "Andronika Eternal Herald [Foil] (Mercurial Heart)",
+    "oldPrice": "$5.35",
+    "newPrice": "$11.76",
+    "change": "+119.8%",
+    "up": true,
+    "absDiff": 6.41
+  },
+  {
+    "name": "Mend Flesh [Foil] (Mortal Ambition)",
+    "oldPrice": "$18.99",
+    "newPrice": "$24.98",
+    "change": "+31.5%",
+    "up": true,
+    "absDiff": 5.990000000000002
+  },
+  {
+    "name": "Stoke the Flames [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$21.99",
+    "newPrice": "$16.56",
+    "change": "-24.7%",
+    "up": false,
+    "absDiff": 5.43
+  },
+  {
+    "name": "Arclight Onslaught [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$28.97",
+    "newPrice": "$24.57",
+    "change": "-15.2%",
+    "up": false,
+    "absDiff": 4.399999999999999
+  },
+  {
+    "name": "Backup Charger [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$19.98",
+    "newPrice": "$16.57",
+    "change": "-17.1%",
+    "up": false,
+    "absDiff": 3.41
+  },
+  {
+    "name": "Bianca Opulent Portress [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$8.99",
+    "newPrice": "$5.78",
+    "change": "-35.7%",
+    "up": false,
+    "absDiff": 3.21
+  },
+  {
+    "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$16.48",
+    "newPrice": "$13.31",
+    "change": "-19.2%",
+    "up": false,
+    "absDiff": 3.17
+  },
+  {
+    "name": "Scherzo Prestissimo [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$8.98",
+    "newPrice": "$6.00",
+    "change": "-33.2%",
+    "up": false,
+    "absDiff": 2.9800000000000004
+  },
+  {
+    "name": "Five of Diamonds [Foil] (Radiant Origins)",
+    "oldPrice": "$4.69",
+    "newPrice": "$1.99",
+    "change": "-57.6%",
+    "up": false,
+    "absDiff": 2.7
+  },
+  {
+    "name": "Lagomorph Piece [Foil] (Phantom Monarchs)",
+    "oldPrice": "$4.71",
+    "newPrice": "$7.41",
+    "change": "+57.3%",
+    "up": true,
+    "absDiff": 2.7
   }
 ]

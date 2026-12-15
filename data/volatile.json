@@ -1,122 +1,122 @@
 [
   {
-    "name": "Nuriel Seraphic Paladin CSR [CSR (Foil)] (Radiant Origins)",
-    "oldPrice": "$366.64",
-    "newPrice": "$299.99",
-    "change": "-18.2%",
+    "name": "Diana Haunt Reminiscence [Foil] (Phantom Monarchs)",
+    "oldPrice": "$24.95",
+    "newPrice": "$14.99",
+    "change": "-39.9%",
     "up": false,
-    "absDiff": 66.64999999999998
+    "absDiff": 9.959999999999999
   },
   {
-    "name": "Nullifying Lantern Curio Foil [Foil] (Phantom Monarchs)",
-    "oldPrice": "$103.22",
-    "newPrice": "$69.99",
-    "change": "-32.2%",
+    "name": "Voxilis Finale Ultimo [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$25.49",
+    "newPrice": "$17.05",
+    "change": "-33.1%",
     "up": false,
-    "absDiff": 33.230000000000004
+    "absDiff": 8.439999999999998
   },
   {
-    "name": "Augustine Votary of Yore [Foil] (.asphodel/paradise)",
-    "oldPrice": "$17.95",
-    "newPrice": "$26.09",
-    "change": "+45.3%",
-    "up": true,
-    "absDiff": 8.14
-  },
-  {
-    "name": "Kizuna AI Virtual Artist [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$22.98",
-    "newPrice": "$15.56",
-    "change": "-32.3%",
+    "name": "Pericardium Fractal [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$8.98",
+    "newPrice": "$2.06",
+    "change": "-77.1%",
     "up": false,
-    "absDiff": 7.42
+    "absDiff": 6.92
   },
   {
-    "name": "Sink into Oblivion [Normal] (Promotional Cards)",
-    "oldPrice": "$9.93",
-    "newPrice": "$3.00",
-    "change": "-69.8%",
+    "name": "Purging Interference [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$9.98",
+    "newPrice": "$3.92",
+    "change": "-60.7%",
     "up": false,
-    "absDiff": 6.93
+    "absDiff": 6.0600000000000005
   },
   {
-    "name": "Andronika Eternal Herald [Foil] (Mercurial Heart)",
-    "oldPrice": "$5.35",
-    "newPrice": "$11.76",
-    "change": "+119.8%",
-    "up": true,
-    "absDiff": 6.41
-  },
-  {
-    "name": "Mend Flesh [Foil] (Mortal Ambition)",
+    "name": "Plutus Fortunes Favor [Foil] (.asphodel/paradise)",
     "oldPrice": "$18.99",
-    "newPrice": "$24.98",
-    "change": "+31.5%",
-    "up": true,
-    "absDiff": 5.990000000000002
+    "newPrice": "$14.65",
+    "change": "-22.9%",
+    "up": false,
+    "absDiff": 4.339999999999998
   },
   {
-    "name": "Stoke the Flames [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$21.99",
-    "newPrice": "$16.56",
-    "change": "-24.7%",
+    "name": "Spirit of Trials [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$9.98",
+    "newPrice": "$5.69",
+    "change": "-43.0%",
     "up": false,
-    "absDiff": 5.43
+    "absDiff": 4.29
   },
   {
-    "name": "Arclight Onslaught [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$28.97",
-    "newPrice": "$24.57",
-    "change": "-15.2%",
+    "name": "Blistering Insight [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$6.99",
+    "newPrice": "$3.37",
+    "change": "-51.8%",
     "up": false,
-    "absDiff": 4.399999999999999
-  },
-  {
-    "name": "Backup Charger [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$19.98",
-    "newPrice": "$16.57",
-    "change": "-17.1%",
-    "up": false,
-    "absDiff": 3.41
-  },
-  {
-    "name": "Bianca Opulent Portress [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$8.99",
-    "newPrice": "$5.78",
-    "change": "-35.7%",
-    "up": false,
-    "absDiff": 3.21
+    "absDiff": 3.62
   },
   {
     "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$16.48",
-    "newPrice": "$13.31",
-    "change": "-19.2%",
+    "oldPrice": "$13.31",
+    "newPrice": "$9.91",
+    "change": "-25.5%",
     "up": false,
-    "absDiff": 3.17
+    "absDiff": 3.4000000000000004
+  },
+  {
+    "name": "Shangxiang Fierce Princess [Foil] (Abyssal Heaven)",
+    "oldPrice": "$11.99",
+    "newPrice": "$8.99",
+    "change": "-25.0%",
+    "up": false,
+    "absDiff": 3.0
+  },
+  {
+    "name": "Kongming Ascetic Vice [Foil] (Mortal Ambition)",
+    "oldPrice": "$4.64",
+    "newPrice": "$1.97",
+    "change": "-57.5%",
+    "up": false,
+    "absDiff": 2.67
+  },
+  {
+    "name": "False Step [Foil] (Phantom Monarchs Event Pack)",
+    "oldPrice": "$15.99",
+    "newPrice": "$13.49",
+    "change": "-15.6%",
+    "up": false,
+    "absDiff": 2.5
+  },
+  {
+    "name": "Overlord Mk III [Foil] (Mercurial Heart)",
+    "oldPrice": "$10.61",
+    "newPrice": "$12.66",
+    "change": "+19.3%",
+    "up": true,
+    "absDiff": 2.0500000000000007
+  },
+  {
+    "name": "Current Groover Interference Curio Foil [Foil] (.asphodel/paradise)",
+    "oldPrice": "$8.00",
+    "newPrice": "$9.98",
+    "change": "+24.8%",
+    "up": true,
+    "absDiff": 1.9800000000000004
+  },
+  {
+    "name": "Bianca Opulent Portress [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$5.78",
+    "newPrice": "$3.97",
+    "change": "-31.3%",
+    "up": false,
+    "absDiff": 1.81
   },
   {
     "name": "Scherzo Prestissimo [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$8.98",
-    "newPrice": "$6.00",
-    "change": "-33.2%",
+    "oldPrice": "$6.00",
+    "newPrice": "$4.42",
+    "change": "-26.3%",
     "up": false,
-    "absDiff": 2.9800000000000004
-  },
-  {
-    "name": "Five of Diamonds [Foil] (Radiant Origins)",
-    "oldPrice": "$4.69",
-    "newPrice": "$1.99",
-    "change": "-57.6%",
-    "up": false,
-    "absDiff": 2.7
-  },
-  {
-    "name": "Lagomorph Piece [Foil] (Phantom Monarchs)",
-    "oldPrice": "$4.71",
-    "newPrice": "$7.41",
-    "change": "+57.3%",
-    "up": true,
-    "absDiff": 2.7
+    "absDiff": 1.58
   }
 ]

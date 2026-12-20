@@ -1,82 +1,74 @@
 [
   {
-    "name": "Sun Ce Weaponsmaster CSR [CSR (Foil)] (Abyssal Heaven)",
-    "oldPrice": "$120.00",
-    "newPrice": "$99.99",
-    "change": "-16.7%",
-    "up": false,
-    "absDiff": 20.010000000000005
-  },
-  {
-    "name": "Voltaic Sphere [Foil] (Fractured Crown)",
-    "oldPrice": "$12.99",
-    "newPrice": "$8.99",
-    "change": "-30.8%",
-    "up": false,
-    "absDiff": 4.0
-  },
-  {
-    "name": "Kongming Fel Eidolon [Normal] (Radiant Origins: Pantheon)",
-    "oldPrice": "$5.99",
-    "newPrice": "$9.98",
-    "change": "+66.6%",
+    "name": "Arcane Sight [Foil] (Phantom Monarchs)",
+    "oldPrice": "$99.99",
+    "newPrice": "$125.00",
+    "change": "+25.0%",
     "up": true,
-    "absDiff": 3.99
+    "absDiff": 25.010000000000005
   },
   {
-    "name": "Stratus Deflector [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$9.99",
-    "newPrice": "$6.49",
-    "change": "-35.0%",
+    "name": "Honorable Vanguard [Normal] (Promotional Cards)",
+    "oldPrice": "$17.98",
+    "newPrice": "$3.99",
+    "change": "-77.8%",
     "up": false,
-    "absDiff": 3.5
+    "absDiff": 13.99
   },
   {
-    "name": "Cremate [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$3.99",
-    "newPrice": "$1.86",
-    "change": "-53.4%",
+    "name": "Necklace of Foresight [Foil] (Radiant Origins)",
+    "oldPrice": "$23.74",
+    "newPrice": "$18.12",
+    "change": "-23.7%",
     "up": false,
-    "absDiff": 2.13
+    "absDiff": 5.619999999999997
   },
   {
-    "name": "Tributary Stifle [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$4.72",
-    "newPrice": "$2.71",
-    "change": "-42.6%",
-    "up": false,
-    "absDiff": 2.01
+    "name": "Enveloping Soulmist [Foil] (Phantom Monarchs)",
+    "oldPrice": "$1.50",
+    "newPrice": "$6.82",
+    "change": "+354.7%",
+    "up": true,
+    "absDiff": 5.32
   },
   {
-    "name": "Coruscant IEM [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$8.42",
-    "newPrice": "$7.06",
-    "change": "-16.2%",
+    "name": "Casella Skys Cantatrice [Foil] (.asphodel/cantabile)",
+    "oldPrice": "$20.00",
+    "newPrice": "$17.00",
+    "change": "-15.0%",
     "up": false,
-    "absDiff": 1.3600000000000003
+    "absDiff": 3.0
   },
   {
-    "name": "Progenerator Overseer [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$3.99",
-    "newPrice": "$2.64",
-    "change": "-33.8%",
+    "name": "Frostbind [Normal] (Promotional Cards)",
+    "oldPrice": "$17.00",
+    "newPrice": "$14.00",
+    "change": "-17.6%",
     "up": false,
-    "absDiff": 1.35
+    "absDiff": 3.0
   },
   {
-    "name": "Elysian Aspirant [Foil] (.asphodel/paradise)",
-    "oldPrice": "$4.76",
-    "newPrice": "$3.65",
-    "change": "-23.3%",
+    "name": "Deadly Opportunist [Foil] (Distorted Reflections)",
+    "oldPrice": "$4.00",
+    "newPrice": "$1.19",
+    "change": "-70.2%",
     "up": false,
-    "absDiff": 1.1099999999999999
+    "absDiff": 2.81
   },
   {
-    "name": "Spirit of Trials [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$3.52",
-    "newPrice": "$2.51",
-    "change": "-28.7%",
+    "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$3.83",
+    "newPrice": "$1.79",
+    "change": "-53.3%",
     "up": false,
-    "absDiff": 1.0100000000000002
+    "absDiff": 2.04
+  },
+  {
+    "name": "Spellshield Double [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$2.66",
+    "newPrice": "$3.74",
+    "change": "+40.6%",
+    "up": true,
+    "absDiff": 1.08
   }
 ]

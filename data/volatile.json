@@ -1,74 +1,122 @@
 [
   {
-    "name": "Arcane Sight [Foil] (Phantom Monarchs)",
-    "oldPrice": "$99.99",
-    "newPrice": "$125.00",
-    "change": "+25.0%",
+    "name": "Penumbral Waltz CSR [CSR (Foil)] (Mercurial Heart)",
+    "oldPrice": "$390.00",
+    "newPrice": "$299.99",
+    "change": "-23.1%",
+    "up": false,
+    "absDiff": 90.00999999999999
+  },
+  {
+    "name": "Nightframe Hounds Bike UR [Foil] (.asphodel/paradise)",
+    "oldPrice": "$200.00",
+    "newPrice": "$147.43",
+    "change": "-26.3%",
+    "up": false,
+    "absDiff": 52.56999999999999
+  },
+  {
+    "name": "Stifling Trap [Foil] (Supporter Pack 3)",
+    "oldPrice": "$80.00",
+    "newPrice": "$60.00",
+    "change": "-25.0%",
+    "up": false,
+    "absDiff": 20.0
+  },
+  {
+    "name": "Tor Realmwalker Colossus [Foil] (Radiant Origins)",
+    "oldPrice": "$18.99",
+    "newPrice": "$2.86",
+    "change": "-84.9%",
+    "up": false,
+    "absDiff": 16.13
+  },
+  {
+    "name": "Winbless Lookout [Foil] (Mercurial Heart Alter Edition)",
+    "oldPrice": "$60.00",
+    "newPrice": "$73.75",
+    "change": "+22.9%",
     "up": true,
-    "absDiff": 25.010000000000005
+    "absDiff": 13.75
   },
   {
-    "name": "Honorable Vanguard [Normal] (Promotional Cards)",
-    "oldPrice": "$17.98",
-    "newPrice": "$3.99",
-    "change": "-77.8%",
-    "up": false,
-    "absDiff": 13.99
-  },
-  {
-    "name": "Necklace of Foresight [Foil] (Radiant Origins)",
-    "oldPrice": "$23.74",
-    "newPrice": "$18.12",
-    "change": "-23.7%",
-    "up": false,
-    "absDiff": 5.619999999999997
-  },
-  {
-    "name": "Enveloping Soulmist [Foil] (Phantom Monarchs)",
-    "oldPrice": "$1.50",
-    "newPrice": "$6.82",
-    "change": "+354.7%",
+    "name": "Sealed Blade [Foil] (Dawn of Ashes 1st Edition)",
+    "oldPrice": "$26.99",
+    "newPrice": "$39.99",
+    "change": "+48.2%",
     "up": true,
-    "absDiff": 5.32
+    "absDiff": 13.000000000000004
   },
   {
-    "name": "Casella Skys Cantatrice [Foil] (.asphodel/cantabile)",
-    "oldPrice": "$20.00",
-    "newPrice": "$17.00",
-    "change": "-15.0%",
+    "name": "Prismatic Edge [Foil] (Radiant Origins)",
+    "oldPrice": "$65.00",
+    "newPrice": "$53.33",
+    "change": "-18.0%",
     "up": false,
-    "absDiff": 3.0
+    "absDiff": 11.670000000000002
   },
   {
-    "name": "Frostbind [Normal] (Promotional Cards)",
-    "oldPrice": "$17.00",
-    "newPrice": "$14.00",
-    "change": "-17.6%",
-    "up": false,
-    "absDiff": 3.0
+    "name": "Spellshield Double [Foil] (.asphodel/cantabile)",
+    "oldPrice": "$23.00",
+    "newPrice": "$34.00",
+    "change": "+47.8%",
+    "up": true,
+    "absDiff": 11.0
   },
   {
-    "name": "Deadly Opportunist [Foil] (Distorted Reflections)",
-    "oldPrice": "$4.00",
-    "newPrice": "$1.19",
-    "change": "-70.2%",
+    "name": "Equinox Hour [Foil] (Radiant Origins)",
+    "oldPrice": "$10.99",
+    "newPrice": "$0.86",
+    "change": "-92.2%",
     "up": false,
-    "absDiff": 2.81
+    "absDiff": 10.13
   },
   {
-    "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$3.83",
-    "newPrice": "$1.79",
-    "change": "-53.3%",
+    "name": "Leviathan Irruption [Foil] (.asphodel/cantabile)",
+    "oldPrice": "$24.00",
+    "newPrice": "$31.00",
+    "change": "+29.2%",
+    "up": true,
+    "absDiff": 7.0
+  },
+  {
+    "name": "Voxilis Finale Ultimo [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$8.11",
+    "newPrice": "$3.18",
+    "change": "-60.8%",
     "up": false,
-    "absDiff": 2.04
+    "absDiff": 4.93
+  },
+  {
+    "name": "Arclight Onslaught [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$12.90",
+    "newPrice": "$8.77",
+    "change": "-32.0%",
+    "up": false,
+    "absDiff": 4.130000000000001
+  },
+  {
+    "name": "Stoke the Flames [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$10.63",
+    "newPrice": "$7.46",
+    "change": "-29.8%",
+    "up": false,
+    "absDiff": 3.170000000000001
   },
   {
     "name": "Spellshield Double [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$2.66",
-    "newPrice": "$3.74",
-    "change": "+40.6%",
+    "oldPrice": "$3.74",
+    "newPrice": "$6.20",
+    "change": "+65.8%",
     "up": true,
-    "absDiff": 1.08
+    "absDiff": 2.46
+  },
+  {
+    "name": "Kizuna AI Virtual Artist [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$10.26",
+    "newPrice": "$7.87",
+    "change": "-23.3%",
+    "up": false,
+    "absDiff": 2.3899999999999997
   }
 ]

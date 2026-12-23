@@ -1,122 +1,82 @@
 [
   {
-    "name": "Fractured Memories [Foil] (Promotional Cards)",
-    "oldPrice": "$113.66",
-    "newPrice": "$95.50",
-    "change": "-16.0%",
+    "name": "Golden Checkmate CSR [CSR (Foil)] (Radiant Origins)",
+    "oldPrice": "$359.99",
+    "newPrice": "$299.99",
+    "change": "-16.7%",
     "up": false,
-    "absDiff": 18.159999999999997
+    "absDiff": 60.0
   },
   {
-    "name": "Harness Lightning [Foil] (Radiant Origins Event Pack)",
-    "oldPrice": "$42.49",
-    "newPrice": "$29.98",
-    "change": "-29.4%",
+    "name": "Library Witch [Foil] (Supporter Pack 3)",
+    "oldPrice": "$34.94",
+    "newPrice": "$19.89",
+    "change": "-43.1%",
     "up": false,
-    "absDiff": 12.510000000000002
+    "absDiff": 15.049999999999997
   },
   {
-    "name": "Casella ReCollection Skys Cantatrice Box [Normal] (Casella Re:Collection, Sky's Cantatrice)",
-    "oldPrice": "$74.38",
-    "newPrice": "$62.51",
-    "change": "-16.0%",
-    "up": false,
-    "absDiff": 11.869999999999997
-  },
-  {
-    "name": "RAM Droid [Foil] (.asphodel/cantabile)",
-    "oldPrice": "$4.99",
-    "newPrice": "$13.12",
-    "change": "+162.9%",
+    "name": "Arcane Blast [Foil] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$1.69",
+    "newPrice": "$5.58",
+    "change": "+230.2%",
     "up": true,
-    "absDiff": 8.129999999999999
+    "absDiff": 3.89
   },
   {
-    "name": "Tera Sight [Foil] (Mortal Ambition)",
-    "oldPrice": "$5.76",
-    "newPrice": "$8.27",
-    "change": "+43.6%",
+    "name": "Tribute Singer [Normal] (.asphodel/paradise)",
+    "oldPrice": "$2.75",
+    "newPrice": "$4.86",
+    "change": "+76.7%",
     "up": true,
-    "absDiff": 2.51
+    "absDiff": 2.1100000000000003
   },
   {
-    "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$1.86",
-    "newPrice": "$4.25",
-    "change": "+128.5%",
+    "name": "ZENA Echo Weaver [Normal] (.asphodel/paradise)",
+    "oldPrice": "$2.42",
+    "newPrice": "$3.69",
+    "change": "+52.5%",
     "up": true,
-    "absDiff": 2.3899999999999997
+    "absDiff": 1.27
   },
   {
-    "name": "Starlit Apothecary [Foil] (Radiant Origins)",
-    "oldPrice": "$5.99",
-    "newPrice": "$3.75",
-    "change": "-37.4%",
+    "name": "Exia Sight [Foil] (Mortal Ambition)",
+    "oldPrice": "$3.52",
+    "newPrice": "$4.64",
+    "change": "+31.8%",
+    "up": true,
+    "absDiff": 1.1199999999999997
+  },
+  {
+    "name": "Silver Soldier [Foil] (Radiant Origins)",
+    "oldPrice": "$3.00",
+    "newPrice": "$1.90",
+    "change": "-36.7%",
     "up": false,
-    "absDiff": 2.24
+    "absDiff": 1.1
   },
   {
-    "name": "Turbo Charge [Foil] (Mercurial Heart)",
+    "name": "Forese Fervid Cantor [Normal] (.asphodel/paradise)",
+    "oldPrice": "$4.23",
+    "newPrice": "$5.31",
+    "change": "+25.5%",
+    "up": true,
+    "absDiff": 1.0799999999999992
+  },
+  {
+    "name": "Skirting Step [Foil] (Supporter Pack 3)",
     "oldPrice": "$2.99",
-    "newPrice": "$4.99",
-    "change": "+66.9%",
-    "up": true,
-    "absDiff": 2.0
-  },
-  {
-    "name": "Song of Frost [Foil] (Distorted Reflections)",
-    "oldPrice": "$4.37",
-    "newPrice": "$2.98",
-    "change": "-31.8%",
+    "newPrice": "$1.99",
+    "change": "-33.4%",
     "up": false,
-    "absDiff": 1.3900000000000001
+    "absDiff": 1.0000000000000002
   },
   {
-    "name": "Spellshield Double [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$6.20",
-    "newPrice": "$7.56",
-    "change": "+21.9%",
-    "up": true,
-    "absDiff": 1.3599999999999994
-  },
-  {
-    "name": "neos sight [Foil] (Alchemical Revolution)",
-    "oldPrice": "$2.07",
-    "newPrice": "$3.22",
-    "change": "+55.6%",
-    "up": true,
-    "absDiff": 1.1500000000000004
-  },
-  {
-    "name": "Clumsy Apprentice [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$1.99",
-    "newPrice": "$0.90",
-    "change": "-54.8%",
+    "name": "Convergent Beam [Foil] (.asphodel/paradise)",
+    "oldPrice": "$3.49",
+    "newPrice": "$2.49",
+    "change": "-28.7%",
     "up": false,
-    "absDiff": 1.0899999999999999
-  },
-  {
-    "name": "Barrier Servant [Foil] (Supporter Pack 1)",
-    "oldPrice": "$2.99",
-    "newPrice": "$1.95",
-    "change": "-34.8%",
-    "up": false,
-    "absDiff": 1.0400000000000003
-  },
-  {
-    "name": "Accepted Contract [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$0.99",
-    "newPrice": "$2.00",
-    "change": "+102.0%",
-    "up": true,
-    "absDiff": 1.01
-  },
-  {
-    "name": "Fiery Momentum [Foil] (.asphodel/paradise Event Pack)",
-    "oldPrice": "$4.95",
-    "newPrice": "$5.95",
-    "change": "+20.2%",
-    "up": true,
     "absDiff": 1.0
   }
 ]

@@ -1,82 +1,66 @@
 [
   {
-    "name": "Golden Checkmate CSR [CSR (Foil)] (Radiant Origins)",
-    "oldPrice": "$359.99",
-    "newPrice": "$299.99",
-    "change": "-16.7%",
-    "up": false,
-    "absDiff": 60.0
-  },
-  {
-    "name": "Library Witch [Foil] (Supporter Pack 3)",
-    "oldPrice": "$34.94",
-    "newPrice": "$19.89",
-    "change": "-43.1%",
-    "up": false,
-    "absDiff": 15.049999999999997
-  },
-  {
-    "name": "Arcane Blast [Foil] (Dawn of Ashes Alter Edition)",
-    "oldPrice": "$1.69",
-    "newPrice": "$5.58",
-    "change": "+230.2%",
+    "name": "Coronal of Rejuvenation [Foil] (Promotional Cards)",
+    "oldPrice": "$19.99",
+    "newPrice": "$39.99",
+    "change": "+100.1%",
     "up": true,
-    "absDiff": 3.89
+    "absDiff": 20.000000000000004
   },
   {
-    "name": "Tribute Singer [Normal] (.asphodel/paradise)",
-    "oldPrice": "$2.75",
-    "newPrice": "$4.86",
-    "change": "+76.7%",
-    "up": true,
-    "absDiff": 2.1100000000000003
-  },
-  {
-    "name": "ZENA Echo Weaver [Normal] (.asphodel/paradise)",
-    "oldPrice": "$2.42",
-    "newPrice": "$3.69",
-    "change": "+52.5%",
-    "up": true,
-    "absDiff": 1.27
-  },
-  {
-    "name": "Exia Sight [Foil] (Mortal Ambition)",
-    "oldPrice": "$3.52",
-    "newPrice": "$4.64",
-    "change": "+31.8%",
-    "up": true,
-    "absDiff": 1.1199999999999997
-  },
-  {
-    "name": "Silver Soldier [Foil] (Radiant Origins)",
-    "oldPrice": "$3.00",
-    "newPrice": "$1.90",
-    "change": "-36.7%",
+    "name": "Spirit of Chess [Foil] (Radiant Origins)",
+    "oldPrice": "$24.14",
+    "newPrice": "$18.86",
+    "change": "-21.9%",
     "up": false,
-    "absDiff": 1.1
+    "absDiff": 5.280000000000001
   },
   {
-    "name": "Forese Fervid Cantor [Normal] (.asphodel/paradise)",
-    "oldPrice": "$4.23",
-    "newPrice": "$5.31",
-    "change": "+25.5%",
+    "name": "Fracturize [Normal] (Pantheon Deck Dante, Hemomancer)",
+    "oldPrice": "$2.49",
+    "newPrice": "$6.24",
+    "change": "+150.6%",
     "up": true,
-    "absDiff": 1.0799999999999992
+    "absDiff": 3.75
   },
   {
-    "name": "Skirting Step [Foil] (Supporter Pack 3)",
-    "oldPrice": "$2.99",
-    "newPrice": "$1.99",
-    "change": "-33.4%",
-    "up": false,
-    "absDiff": 1.0000000000000002
+    "name": "Arcanists Prism [Foil] (Radiant Origins)",
+    "oldPrice": "$5.01",
+    "newPrice": "$7.85",
+    "change": "+56.7%",
+    "up": true,
+    "absDiff": 2.84
   },
   {
-    "name": "Convergent Beam [Foil] (.asphodel/paradise)",
-    "oldPrice": "$3.49",
-    "newPrice": "$2.49",
-    "change": "-28.7%",
+    "name": "RAM Droid [Foil] (.asphodel/cantabile)",
+    "oldPrice": "$13.12",
+    "newPrice": "$15.94",
+    "change": "+21.5%",
+    "up": true,
+    "absDiff": 2.8200000000000003
+  },
+  {
+    "name": "GustTech Shield [Foil] (.asphodel/paradise)",
+    "oldPrice": "$5.90",
+    "newPrice": "$3.20",
+    "change": "-45.8%",
     "up": false,
-    "absDiff": 1.0
+    "absDiff": 2.7
+  },
+  {
+    "name": "Forgelight Shieldmaiden [Foil] (Alchemical Revolution)",
+    "oldPrice": "$4.50",
+    "newPrice": "$2.75",
+    "change": "-38.9%",
+    "up": false,
+    "absDiff": 1.75
+  },
+  {
+    "name": "Electrostatic Discharge [Normal] (Casella Re:Collection, Sky's Cantatrice)",
+    "oldPrice": "$0.25",
+    "newPrice": "$1.37",
+    "change": "+448.0%",
+    "up": true,
+    "absDiff": 1.12
   }
 ]

@@ -1,66 +1,58 @@
 [
   {
-    "name": "Coronal of Rejuvenation [Foil] (Promotional Cards)",
-    "oldPrice": "$19.99",
-    "newPrice": "$39.99",
-    "change": "+100.1%",
+    "name": "Argus All Seeing Giant [Foil] (Radiant Origins)",
+    "oldPrice": "$103.24",
+    "newPrice": "$119.97",
+    "change": "+16.2%",
     "up": true,
-    "absDiff": 20.000000000000004
+    "absDiff": 16.730000000000004
   },
   {
-    "name": "Spirit of Chess [Foil] (Radiant Origins)",
-    "oldPrice": "$24.14",
-    "newPrice": "$18.86",
-    "change": "-21.9%",
+    "name": "astarte celestial dawn [Foil] (Alchemical Revolution)",
+    "oldPrice": "$7.05",
+    "newPrice": "$10.99",
+    "change": "+55.9%",
+    "up": true,
+    "absDiff": 3.9400000000000004
+  },
+  {
+    "name": "Tonoris Lone Mercenary [Foil] (Alchemical Revolution)",
+    "oldPrice": "$18.93",
+    "newPrice": "$15.91",
+    "change": "-16.0%",
     "up": false,
-    "absDiff": 5.280000000000001
-  },
-  {
-    "name": "Fracturize [Normal] (Pantheon Deck Dante, Hemomancer)",
-    "oldPrice": "$2.49",
-    "newPrice": "$6.24",
-    "change": "+150.6%",
-    "up": true,
-    "absDiff": 3.75
-  },
-  {
-    "name": "Arcanists Prism [Foil] (Radiant Origins)",
-    "oldPrice": "$5.01",
-    "newPrice": "$7.85",
-    "change": "+56.7%",
-    "up": true,
-    "absDiff": 2.84
+    "absDiff": 3.0199999999999996
   },
   {
     "name": "RAM Droid [Foil] (.asphodel/cantabile)",
-    "oldPrice": "$13.12",
-    "newPrice": "$15.94",
-    "change": "+21.5%",
+    "oldPrice": "$15.94",
+    "newPrice": "$18.35",
+    "change": "+15.1%",
     "up": true,
-    "absDiff": 2.8200000000000003
+    "absDiff": 2.410000000000002
   },
   {
-    "name": "GustTech Shield [Foil] (.asphodel/paradise)",
-    "oldPrice": "$5.90",
-    "newPrice": "$3.20",
-    "change": "-45.8%",
+    "name": "Revitalizing Cleanse [Normal] (Promotional Cards)",
+    "oldPrice": "$7.24",
+    "newPrice": "$4.99",
+    "change": "-31.1%",
     "up": false,
-    "absDiff": 2.7
+    "absDiff": 2.25
   },
   {
-    "name": "Forgelight Shieldmaiden [Foil] (Alchemical Revolution)",
-    "oldPrice": "$4.50",
-    "newPrice": "$2.75",
-    "change": "-38.9%",
+    "name": "Penumbral Waltz [Foil] (Mercurial Heart)",
+    "oldPrice": "$10.00",
+    "newPrice": "$8.50",
+    "change": "-15.0%",
     "up": false,
-    "absDiff": 1.75
+    "absDiff": 1.5
   },
   {
-    "name": "Electrostatic Discharge [Normal] (Casella Re:Collection, Sky's Cantatrice)",
-    "oldPrice": "$0.25",
-    "newPrice": "$1.37",
-    "change": "+448.0%",
+    "name": "wayfinder s map [Foil] (Alchemical Revolution)",
+    "oldPrice": "$5.14",
+    "newPrice": "$6.31",
+    "change": "+22.8%",
     "up": true,
-    "absDiff": 1.12
+    "absDiff": 1.17
   }
 ]

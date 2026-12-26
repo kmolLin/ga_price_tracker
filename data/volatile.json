@@ -1,58 +1,42 @@
 [
   {
-    "name": "Argus All Seeing Giant [Foil] (Radiant Origins)",
-    "oldPrice": "$103.24",
-    "newPrice": "$119.97",
-    "change": "+16.2%",
-    "up": true,
-    "absDiff": 16.730000000000004
-  },
-  {
-    "name": "astarte celestial dawn [Foil] (Alchemical Revolution)",
-    "oldPrice": "$7.05",
-    "newPrice": "$10.99",
-    "change": "+55.9%",
-    "up": true,
-    "absDiff": 3.9400000000000004
-  },
-  {
-    "name": "Tonoris Lone Mercenary [Foil] (Alchemical Revolution)",
-    "oldPrice": "$18.93",
-    "newPrice": "$15.91",
-    "change": "-16.0%",
+    "name": "Fairy Whispers [Foil] (Radiant Origins Event Pack)",
+    "oldPrice": "$43.09",
+    "newPrice": "$36.33",
+    "change": "-15.7%",
     "up": false,
-    "absDiff": 3.0199999999999996
+    "absDiff": 6.760000000000005
   },
   {
-    "name": "RAM Droid [Foil] (.asphodel/cantabile)",
-    "oldPrice": "$15.94",
-    "newPrice": "$18.35",
-    "change": "+15.1%",
-    "up": true,
-    "absDiff": 2.410000000000002
-  },
-  {
-    "name": "Revitalizing Cleanse [Normal] (Promotional Cards)",
-    "oldPrice": "$7.24",
-    "newPrice": "$4.99",
-    "change": "-31.1%",
+    "name": "Nullifying Mirror [Foil] (Abyssal Heaven)",
+    "oldPrice": "$29.44",
+    "newPrice": "$24.31",
+    "change": "-17.4%",
     "up": false,
-    "absDiff": 2.25
+    "absDiff": 5.130000000000003
   },
   {
-    "name": "Penumbral Waltz [Foil] (Mercurial Heart)",
-    "oldPrice": "$10.00",
-    "newPrice": "$8.50",
-    "change": "-15.0%",
-    "up": false,
-    "absDiff": 1.5
-  },
-  {
-    "name": "wayfinder s map [Foil] (Alchemical Revolution)",
-    "oldPrice": "$5.14",
-    "newPrice": "$6.31",
-    "change": "+22.8%",
+    "name": "Chromatic [Normal] (Casella Re:Collection, Sky's Cantatrice)",
+    "oldPrice": "$0.25",
+    "newPrice": "$3.12",
+    "change": "+1148.0%",
     "up": true,
-    "absDiff": 1.17
+    "absDiff": 2.87
+  },
+  {
+    "name": "Protocol DUPLICATION [Normal] (Beatrice Re:Collection, Master Directive)",
+    "oldPrice": "$0.25",
+    "newPrice": "$2.62",
+    "change": "+948.0%",
+    "up": true,
+    "absDiff": 2.37
+  },
+  {
+    "name": "Casellas Indomitable Hymn [Normal] (Casella Re:Collection, Sky's Cantatrice)",
+    "oldPrice": "$0.25",
+    "newPrice": "$2.62",
+    "change": "+948.0%",
+    "up": true,
+    "absDiff": 2.37
   }
 ]

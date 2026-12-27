@@ -1,42 +1,50 @@
 [
   {
-    "name": "Fairy Whispers [Foil] (Radiant Origins Event Pack)",
-    "oldPrice": "$43.09",
-    "newPrice": "$36.33",
-    "change": "-15.7%",
+    "name": "Yudi Gossamer Jade [Foil] (Mortal Ambition)",
+    "oldPrice": "$26.99",
+    "newPrice": "$14.90",
+    "change": "-44.8%",
     "up": false,
-    "absDiff": 6.760000000000005
+    "absDiff": 12.089999999999998
   },
   {
-    "name": "Nullifying Mirror [Foil] (Abyssal Heaven)",
-    "oldPrice": "$29.44",
-    "newPrice": "$24.31",
-    "change": "-17.4%",
+    "name": "Blissful Calling [Foil] (Supporter Pack 3)",
+    "oldPrice": "$4.03",
+    "newPrice": "$0.99",
+    "change": "-75.4%",
     "up": false,
-    "absDiff": 5.130000000000003
+    "absDiff": 3.04
   },
   {
-    "name": "Chromatic [Normal] (Casella Re:Collection, Sky's Cantatrice)",
-    "oldPrice": "$0.25",
-    "newPrice": "$3.12",
-    "change": "+1148.0%",
+    "name": "Endura Scepter of Ignition [Foil] (Fractured Crown)",
+    "oldPrice": "$4.63",
+    "newPrice": "$6.34",
+    "change": "+36.9%",
     "up": true,
-    "absDiff": 2.87
+    "absDiff": 1.71
   },
   {
-    "name": "Protocol DUPLICATION [Normal] (Beatrice Re:Collection, Master Directive)",
-    "oldPrice": "$0.25",
-    "newPrice": "$2.62",
-    "change": "+948.0%",
-    "up": true,
-    "absDiff": 2.37
+    "name": "Chime of Endless Dreams [Foil] (Radiant Origins)",
+    "oldPrice": "$6.28",
+    "newPrice": "$4.82",
+    "change": "-23.2%",
+    "up": false,
+    "absDiff": 1.46
   },
   {
-    "name": "Casellas Indomitable Hymn [Normal] (Casella Re:Collection, Sky's Cantatrice)",
-    "oldPrice": "$0.25",
-    "newPrice": "$2.62",
-    "change": "+948.0%",
+    "name": "wayfinder s map [Foil] (Alchemical Revolution)",
+    "oldPrice": "$6.31",
+    "newPrice": "$7.55",
+    "change": "+19.7%",
     "up": true,
-    "absDiff": 2.37
+    "absDiff": 1.2400000000000002
+  },
+  {
+    "name": "Diana Cursebreaker [Foil] (Alchemical Revolution)",
+    "oldPrice": "$2.99",
+    "newPrice": "$1.99",
+    "change": "-33.4%",
+    "up": false,
+    "absDiff": 1.0000000000000002
   }
 ]

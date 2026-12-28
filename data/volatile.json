@@ -1,50 +1,50 @@
 [
   {
-    "name": "Yudi Gossamer Jade [Foil] (Mortal Ambition)",
-    "oldPrice": "$26.99",
-    "newPrice": "$14.90",
-    "change": "-44.8%",
-    "up": false,
-    "absDiff": 12.089999999999998
+    "name": "Searing Rebuke [Normal] (Pantheon Deck Casella, Sky’s Cantatrice)",
+    "oldPrice": "$2.99",
+    "newPrice": "$9.99",
+    "change": "+234.1%",
+    "up": true,
+    "absDiff": 7.0
   },
   {
-    "name": "Blissful Calling [Foil] (Supporter Pack 3)",
-    "oldPrice": "$4.03",
-    "newPrice": "$0.99",
-    "change": "-75.4%",
+    "name": "Cauterizing Seraphim [Foil] (Radiant Origins)",
+    "oldPrice": "$14.89",
+    "newPrice": "$9.86",
+    "change": "-33.8%",
     "up": false,
-    "absDiff": 3.04
+    "absDiff": 5.030000000000001
+  },
+  {
+    "name": "Floodborne Warrior Curio Foil [Foil] (Radiant Origins)",
+    "oldPrice": "$13.02",
+    "newPrice": "$10.69",
+    "change": "-17.9%",
+    "up": false,
+    "absDiff": 2.33
   },
   {
     "name": "Endura Scepter of Ignition [Foil] (Fractured Crown)",
-    "oldPrice": "$4.63",
-    "newPrice": "$6.34",
-    "change": "+36.9%",
+    "oldPrice": "$6.34",
+    "newPrice": "$7.63",
+    "change": "+20.3%",
     "up": true,
-    "absDiff": 1.71
+    "absDiff": 1.29
   },
   {
-    "name": "Chime of Endless Dreams [Foil] (Radiant Origins)",
-    "oldPrice": "$6.28",
-    "newPrice": "$4.82",
-    "change": "-23.2%",
+    "name": "Shizun of the Ash [Foil] (Radiant Origins)",
+    "oldPrice": "$3.99",
+    "newPrice": "$2.80",
+    "change": "-29.8%",
     "up": false,
-    "absDiff": 1.46
+    "absDiff": 1.1900000000000004
   },
   {
-    "name": "wayfinder s map [Foil] (Alchemical Revolution)",
-    "oldPrice": "$6.31",
-    "newPrice": "$7.55",
-    "change": "+19.7%",
+    "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
+    "oldPrice": "$5.23",
+    "newPrice": "$6.36",
+    "change": "+21.6%",
     "up": true,
-    "absDiff": 1.2400000000000002
-  },
-  {
-    "name": "Diana Cursebreaker [Foil] (Alchemical Revolution)",
-    "oldPrice": "$2.99",
-    "newPrice": "$1.99",
-    "change": "-33.4%",
-    "up": false,
-    "absDiff": 1.0000000000000002
+    "absDiff": 1.13
   }
 ]

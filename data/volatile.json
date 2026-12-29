@@ -1,50 +1,50 @@
 [
   {
+    "name": "Dawn of Ashes Alter Edition Booster Box Case [Normal] (Dawn of Ashes Alter Edition)",
+    "oldPrice": "$485.00",
+    "newPrice": "$349.95",
+    "change": "-27.8%",
+    "up": false,
+    "absDiff": 135.05
+  },
+  {
+    "name": "Lavastorm [Foil] (Radiant Origins)",
+    "oldPrice": "$20.50",
+    "newPrice": "$17.25",
+    "change": "-15.9%",
+    "up": false,
+    "absDiff": 3.25
+  },
+  {
     "name": "Searing Rebuke [Normal] (Pantheon Deck Casella, Sky’s Cantatrice)",
-    "oldPrice": "$2.99",
-    "newPrice": "$9.99",
-    "change": "+234.1%",
+    "oldPrice": "$9.99",
+    "newPrice": "$11.60",
+    "change": "+16.1%",
     "up": true,
-    "absDiff": 7.0
+    "absDiff": 1.6099999999999994
   },
   {
-    "name": "Cauterizing Seraphim [Foil] (Radiant Origins)",
-    "oldPrice": "$14.89",
-    "newPrice": "$9.86",
-    "change": "-33.8%",
+    "name": "Suspicious Concoction [Foil] (Distorted Reflections)",
+    "oldPrice": "$4.99",
+    "newPrice": "$3.49",
+    "change": "-30.1%",
     "up": false,
-    "absDiff": 5.030000000000001
+    "absDiff": 1.5
   },
   {
-    "name": "Floodborne Warrior Curio Foil [Foil] (Radiant Origins)",
-    "oldPrice": "$13.02",
-    "newPrice": "$10.69",
-    "change": "-17.9%",
-    "up": false,
-    "absDiff": 2.33
-  },
-  {
-    "name": "Endura Scepter of Ignition [Foil] (Fractured Crown)",
-    "oldPrice": "$6.34",
-    "newPrice": "$7.63",
-    "change": "+20.3%",
+    "name": "Fracturize [Normal] (Pantheon Deck Dante, Hemomancer)",
+    "oldPrice": "$6.99",
+    "newPrice": "$8.27",
+    "change": "+18.3%",
     "up": true,
-    "absDiff": 1.29
+    "absDiff": 1.2799999999999994
   },
   {
-    "name": "Shizun of the Ash [Foil] (Radiant Origins)",
-    "oldPrice": "$3.99",
-    "newPrice": "$2.80",
-    "change": "-29.8%",
+    "name": "Cone of Frost [Foil] (Promotional Cards)",
+    "oldPrice": "$5.99",
+    "newPrice": "$4.99",
+    "change": "-16.7%",
     "up": false,
-    "absDiff": 1.1900000000000004
-  },
-  {
-    "name": "Avatar of Harmonia [Normal] (.asphodel/cantabile)",
-    "oldPrice": "$5.23",
-    "newPrice": "$6.36",
-    "change": "+21.6%",
-    "up": true,
-    "absDiff": 1.13
+    "absDiff": 1.0
   }
 ]

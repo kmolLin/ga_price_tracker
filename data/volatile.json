@@ -1,90 +1,42 @@
 [
   {
-    "name": "Freezing Hail [Foil] (Promotional Cards)",
-    "oldPrice": "$200.00",
-    "newPrice": "$114.60",
-    "change": "-42.7%",
+    "name": "Slimecall Cyclone Curio Foil [Foil] (Radiant Origins)",
+    "oldPrice": "$17.00",
+    "newPrice": "$12.67",
+    "change": "-25.5%",
     "up": false,
-    "absDiff": 85.4
-  },
-  {
-    "name": "Smoke Out [Foil] (Abyssal Heaven)",
-    "oldPrice": "$8.95",
-    "newPrice": "$2.00",
-    "change": "-77.7%",
-    "up": false,
-    "absDiff": 6.949999999999999
-  },
-  {
-    "name": "Gloamspire Headhunter [Foil] (Promotional Cards)",
-    "oldPrice": "$19.50",
-    "newPrice": "$24.00",
-    "change": "+23.1%",
-    "up": true,
-    "absDiff": 4.5
+    "absDiff": 4.33
   },
   {
     "name": "Halcyon Animus [Foil] (Radiant Origins)",
-    "oldPrice": "$10.99",
-    "newPrice": "$6.99",
-    "change": "-36.4%",
-    "up": false,
+    "oldPrice": "$6.99",
+    "newPrice": "$10.99",
+    "change": "+57.2%",
+    "up": true,
     "absDiff": 4.0
   },
   {
-    "name": "Malevolent Vow [Foil] (Distorted Reflections)",
-    "oldPrice": "$5.99",
-    "newPrice": "$3.73",
-    "change": "-37.7%",
+    "name": "tonoris genesis aegis [Foil] (Alchemical Revolution)",
+    "oldPrice": "$12.59",
+    "newPrice": "$10.54",
+    "change": "-16.3%",
     "up": false,
-    "absDiff": 2.2600000000000002
+    "absDiff": 2.0500000000000007
   },
   {
-    "name": "Sapiential Codex [Normal] (Casella Re:Collection, Sky's Cantatrice)",
-    "oldPrice": "$2.99",
-    "newPrice": "$4.99",
-    "change": "+66.9%",
-    "up": true,
+    "name": "Dissuading Halt [Foil] (Promotional Cards)",
+    "oldPrice": "$4.99",
+    "newPrice": "$2.99",
+    "change": "-40.1%",
+    "up": false,
     "absDiff": 2.0
   },
   {
-    "name": "Cao Cao Aspirant of Chaos [Foil] (Mortal Ambition)",
-    "oldPrice": "$3.99",
+    "name": "Suspicious Concoction [Foil] (Distorted Reflections)",
+    "oldPrice": "$3.49",
     "newPrice": "$1.99",
-    "change": "-50.1%",
+    "change": "-43.0%",
     "up": false,
-    "absDiff": 2.0
-  },
-  {
-    "name": "Stellar Bloom [Foil] (Radiant Origins)",
-    "oldPrice": "$2.45",
-    "newPrice": "$0.91",
-    "change": "-62.9%",
-    "up": false,
-    "absDiff": 1.54
-  },
-  {
-    "name": "VelTech Gear Hoarder [Foil] (.asphodel/paradise)",
-    "oldPrice": "$8.00",
-    "newPrice": "$6.48",
-    "change": "-19.0%",
-    "up": false,
-    "absDiff": 1.5199999999999996
-  },
-  {
-    "name": "Stellar Cosmos [Foil] (Radiant Origins)",
-    "oldPrice": "$6.49",
-    "newPrice": "$5.32",
-    "change": "-18.0%",
-    "up": false,
-    "absDiff": 1.17
-  },
-  {
-    "name": "Yuan Shao Crown General [Foil] (Abyssal Heaven)",
-    "oldPrice": "$5.99",
-    "newPrice": "$4.99",
-    "change": "-16.7%",
-    "up": false,
-    "absDiff": 1.0
+    "absDiff": 1.5000000000000002
   }
 ]

@@ -1,42 +1,42 @@
 [
   {
-    "name": "Slimecall Cyclone Curio Foil [Foil] (Radiant Origins)",
-    "oldPrice": "$17.00",
-    "newPrice": "$12.67",
-    "change": "-25.5%",
+    "name": "Trump Set [Foil] (Distorted Reflections)",
+    "oldPrice": "$19.55",
+    "newPrice": "$0.96",
+    "change": "-95.1%",
     "up": false,
-    "absDiff": 4.33
+    "absDiff": 18.59
   },
   {
-    "name": "Halcyon Animus [Foil] (Radiant Origins)",
-    "oldPrice": "$6.99",
-    "newPrice": "$10.99",
-    "change": "+57.2%",
+    "name": "arisanna astral zenith [Foil] (Alchemical Revolution)",
+    "oldPrice": "$26.66",
+    "newPrice": "$19.99",
+    "change": "-25.0%",
+    "up": false,
+    "absDiff": 6.670000000000002
+  },
+  {
+    "name": "Forese Fervid Cantor [Normal] (.asphodel/paradise)",
+    "oldPrice": "$6.82",
+    "newPrice": "$8.34",
+    "change": "+22.3%",
     "up": true,
-    "absDiff": 4.0
+    "absDiff": 1.5199999999999996
   },
   {
-    "name": "tonoris genesis aegis [Foil] (Alchemical Revolution)",
-    "oldPrice": "$12.59",
-    "newPrice": "$10.54",
-    "change": "-16.3%",
-    "up": false,
-    "absDiff": 2.0500000000000007
-  },
-  {
-    "name": "Dissuading Halt [Foil] (Promotional Cards)",
+    "name": "arisanna lucent arbiter [Foil] (Alchemical Revolution)",
     "oldPrice": "$4.99",
-    "newPrice": "$2.99",
-    "change": "-40.1%",
+    "newPrice": "$3.49",
+    "change": "-30.1%",
     "up": false,
-    "absDiff": 2.0
+    "absDiff": 1.5
   },
   {
-    "name": "Suspicious Concoction [Foil] (Distorted Reflections)",
-    "oldPrice": "$3.49",
-    "newPrice": "$1.99",
-    "change": "-43.0%",
+    "name": "Horn of Beastcalling [Foil] (Radiant Origins)",
+    "oldPrice": "$7.47",
+    "newPrice": "$6.30",
+    "change": "-15.7%",
     "up": false,
-    "absDiff": 1.5000000000000002
+    "absDiff": 1.17
   }
 ]
